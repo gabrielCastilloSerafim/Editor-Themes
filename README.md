@@ -1,4 +1,4 @@
-# Xcode Themes (How to install) 🎨
+# Editor Themes (How to install) 🎨
 
 1.  **Clone the Repository**
 
