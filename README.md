@@ -20,6 +20,12 @@
     cp "[Your Theme Name].xccolortheme" ~/Library/Developer/Xcode/UserData/FontAndColorThemes/
     ```
 
+    On Xcode 27 or later, also copy the matching `.xcworkspacecolortheme` file when there is one (quit Xcode first). Xcode 27 uses it instead of the `.xccolortheme`.
+
+    ```bash
+    cp "[Your Theme Name].xcworkspacecolortheme" ~/Library/Developer/Xcode/UserData/FontAndColorThemes/
+    ```
+
 ## Applying the Theme in Xcode 🚀
 
 1.  **Restart Xcode** to ensure it loads the new theme.

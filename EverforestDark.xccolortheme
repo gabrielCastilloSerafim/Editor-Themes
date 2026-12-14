@@ -97,69 +97,69 @@
 	<key>DVTSourceTextSyntaxColors</key>
 	<dict>
 		<key>xcode.syntax.attribute</key>
-		<string>0.901961 0.596078 0.458824 1</string>
+		<string>0.870816 0.520857 0.384679 1</string>
 		<key>xcode.syntax.character</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.comment</key>
-		<string>0.521569 0.572549 0.537255 1</string>
+		<string>0.448309 0.502510 0.463133 1</string>
 		<key>xcode.syntax.comment.doc</key>
-		<string>0.521569 0.572549 0.537255 1</string>
+		<string>0.448309 0.502510 0.463133 1</string>
 		<key>xcode.syntax.comment.doc.keyword</key>
-		<string>0.513725 0.752941 0.572549 1</string>
+		<string>0.447323 0.711083 0.500519 1</string>
 		<key>xcode.syntax.declaration.other</key>
-		<string>0.654902 0.752941 0.501961 1</string>
+		<string>0.593208 0.710542 0.427521 1</string>
 		<key>xcode.syntax.declaration.type</key>
-		<string>0.498039 0.733333 0.701961 1</string>
+		<string>0.430642 0.683570 0.642073 1</string>
 		<key>xcode.syntax.identifier.class</key>
-		<string>0.498039 0.733333 0.701961 1</string>
+		<string>0.430642 0.683570 0.642073 1</string>
 		<key>xcode.syntax.identifier.class.system</key>
-		<string>0.498039 0.733333 0.701961 1</string>
+		<string>0.430642 0.683570 0.642073 1</string>
 		<key>xcode.syntax.identifier.constant</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.identifier.constant.system</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.identifier.function</key>
-		<string>0.654902 0.752941 0.501961 1</string>
+		<string>0.593208 0.710542 0.427521 1</string>
 		<key>xcode.syntax.identifier.function.system</key>
-		<string>0.654902 0.752941 0.501961 1</string>
+		<string>0.593208 0.710542 0.427521 1</string>
 		<key>xcode.syntax.identifier.macro</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.identifier.macro.system</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.identifier.type</key>
-		<string>0.498039 0.733333 0.701961 1</string>
+		<string>0.430642 0.683570 0.642073 1</string>
 		<key>xcode.syntax.identifier.type.system</key>
-		<string>0.498039 0.733333 0.701961 1</string>
+		<string>0.430642 0.683570 0.642073 1</string>
 		<key>xcode.syntax.identifier.variable</key>
-		<string>0.827451 0.776471 0.666667 1</string>
+		<string>0.786875 0.730733 0.603276 1</string>
 		<key>xcode.syntax.identifier.variable.system</key>
-		<string>0.827451 0.776471 0.666667 1</string>
+		<string>0.786875 0.730733 0.603276 1</string>
 		<key>xcode.syntax.keyword</key>
-		<string>0.901961 0.494118 0.501961 1</string>
+		<string>0.868979 0.405236 0.427725 1</string>
 		<key>xcode.syntax.mark</key>
-		<string>0.513725 0.752941 0.572549 1</string>
+		<string>0.550851 0.830218 0.834708 1</string>
 		<key>xcode.syntax.markup.code</key>
-		<string>0.654902 0.752941 0.501961 1</string>
+		<string>0.593208 0.710542 0.427521 1</string>
 		<key>xcode.syntax.number</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.plain</key>
-		<string>0.827451 0.776471 0.666667 1</string>
+		<string>0.786875 0.730733 0.603276 1</string>
 		<key>xcode.syntax.preprocessor</key>
-		<string>0.513725 0.752941 0.572549 1</string>
+		<string>0.447323 0.711083 0.500519 1</string>
 		<key>xcode.syntax.regex</key>
-		<string>0.858824 0.737255 0.498039 1</string>
+		<string>0.593208 0.710542 0.427520 1</string>
 		<key>xcode.syntax.regex.capturename</key>
-		<string>0.513725 0.752941 0.572549 1</string>
+		<string>0.447323 0.711083 0.500519 1</string>
 		<key>xcode.syntax.regex.charname</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.regex.number</key>
-		<string>0.839216 0.6 0.713725 1</string>
+		<string>0.796018 0.518289 0.655767 1</string>
 		<key>xcode.syntax.regex.other</key>
-		<string>0.827451 0.776471 0.666667 0.85</string>
+		<string>0.786875 0.730733 0.603276 0.85</string>
 		<key>xcode.syntax.string</key>
-		<string>0.917647 0.603922 0.592157 1</string>
+		<string>0.447324 0.711083 0.500519 1</string>
 		<key>xcode.syntax.url</key>
-		<string>0.654902 0.752941 0.501961 1</string>
+		<string>0.593208 0.710542 0.427521 1</string>
 	</dict>
 	<key>DVTSourceTextSyntaxFonts</key>
 	<dict>
