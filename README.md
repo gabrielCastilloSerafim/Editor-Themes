@@ -34,3 +34,11 @@
 4.  Select **[Your Theme Name]** from the list on the left.
 
 That's it! Enjoy your custom theme across all your machines.
+
+## Zed (Everforest with a black editor) 🌲
+
+`zed/everforest-black.json` matches the EverforestDark Xcode theme: Everforest Dark Hard with a pure black editor, a darker interface around it, and the terminal scrollbar hidden.
+
+1.  Install the **Everforest** extension (command palette → `zed: extensions`).
+2.  Open your settings (command palette → `zed: open settings file`).
+3.  Merge the keys from `zed/everforest-black.json` into it. If you already have a `terminal` block, add only its `scrollbar` entry.
